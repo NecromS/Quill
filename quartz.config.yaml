@@ -1,0 +1,10 @@
+extends: default
+configuration:
+  pageTitle: Заметки NecromS
+  baseUrl: necroms.github.io/Quill
+  locale: ru-RU
+
+
+
+
+
