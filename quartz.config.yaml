@@ -3,6 +3,46 @@ configuration:
   pageTitle: Заметки NecromS
   baseUrl: necroms.github.io/Quill
   locale: ru-RU
+  contentIndex:
+    enableSiteMap: false
+    enableRSS: false
+plugins:
+  - source: "@quartz-community/explorer"
+    enabled: false
+  - source: "@quartz-community/search"
+    enabled: false
+  - source: "@quartz-community/graph"
+    enabled: false
+  - source: "@quartz-community/backlinks"
+    enabled: false
+  - source: "@quartz-community/folder-page"
+    enabled: false
+  - source: "@quartz-community/tag-page"
+    enabled: false
+  - source: "@quartz-community/breadcrumbs"
+    enabled: false
+  - source: "@quartz-community/recent-notes"
+    enabled: false
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
