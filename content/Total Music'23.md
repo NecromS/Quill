@@ -60,7 +60,7 @@ share: true
 * **[Unearth - The Wretched; The Ruinous](https://open.spotify.com/album/09LBDZTHGu6VF0S8Pcxn34)**
 * **[Alluvial — Death Is But Door](https://open.spotify.com/album/2tSgJjr6WiuRTx4EJsGkRq)**
 
-# **🤞🏻**ожидания
+# 🤞🏻 ожидания
 
 * **[Deicide — Banished By Sin](https://open.spotify.com/album/6s8xggL2f3l0N6KGkrn0vz)**
 * **[Vltimas — Epic](https://open.spotify.com/album/7rRUFkh6GN5WBrOgY2DpZ9)**

@@ -10,6 +10,8 @@ share: true
 
 ![[./assets/total-music-17.jpeg|total-music-17]]
 
+# 📋 полноформаты
+
 1. **[Cut Up "Wherever They May Rot"](https://open.spotify.com/album/3fo5mhual906qD22O3P17W)** — мой особый фаворит, за которым слежу после того как узнал, что Cut Up это новая инкарнация Vomitory. Действительно, стаф невероятно напоминает «рвоту», но все же в музыке стала отсутствовать дибитовая доля и увеличилась читаемость за счёт грувовых моментов. В релизе «где-угодно они могут гнить» не будет открытий, а только добротный дэт шведской закалки с примесями мезы и hm-2. Любителям рвотных ребят обязательно к прослушиванию, по моему мнению лучший релиз в 17ом году.
 2. **[Dying Fetus "Wrong To Fuck With"](https://open.spotify.com/album/0eZiXvvAJcvONgxZJAo3Ms)** - стали возвращаться к корням не меняя своего курса. Единственное что удерживает умирающего зародыша от первой ступени пьедестала - это не редко встречающиеся гитарные «пиликалки». Также, победители в номинации лучший клип 2017 — с брутальнейшей gore-визуализациейи к любимому треку с альбома.
 3. **[Cannibal Corpse "Red Before Black"](https://open.spotify.com/album/2Ecgc9nNxJpXd3gboFPbvz)** - тяжело что-либо резюмировать о тех, кого и так прекрасно все знают. CC снова это сделали — снова записали очередной крутой альбом. Высокая планка которая раз от раза становится только выше. 
@@ -17,12 +19,12 @@ share: true
 5. **[Morbid Angel "Kingdoms Disdained"](https://open.spotify.com/album/2g6JcSOSLuV8i0PD07IDyl)** - я давно утратил веру в дедушек смерть-метала, но больной ангел вновь взошёл на престол в королевстве презренных. Именно то, чего я и ждал последние годы от морбидов. То, какими я их чувствовал раньше и какие мне нужны сейчас. Замыкающий нежданчик от 17.
 6. **[Memoriam "For The Fallen"](https://open.spotify.com/album/5Tx9dDS6Ck2rWzJ0dIkvE2)** - со смертью барабанщика закончилась эра Bolt Thrower. Датируя последний альбом десятилетием назад, я подозревал, что никогда более не услышу боевых гимнов британских пехотинцев. Мой дух воспрял, когда, случайно наткнувшись на [твиттер Карла](https://twitter.com/memoriamUK), узнал о новом проекте Memoriam, который продолжает традиции метателя болтов. Так и вышло - «для падших» не только напоминает BT, но и открывает новую веху в направлении War Death Metal. Грозно, эпично и наполнено горечью.
 
-# Открытия
+# 🗺️ открытия
 
-* [Cigarettes After Sex](https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj)
-* [Gassed Up](https://open.spotify.com/artist/4htJmA4WzMfJzZD5WAvD1R)
-* [Kavinsky](https://open.spotify.com/artist/0UF7XLthtbSF2Eur7559oV)
-* [Rise of the Northstar](https://open.spotify.com/artist/5vDfbSPkurKQxpVVXALJ4K)
+* **[Cigarettes After Sex](https://open.spotify.com/artist/1QAJqy2dA3ihHBFIHRphZj)**
+* **[Gassed Up](https://open.spotify.com/artist/4htJmA4WzMfJzZD5WAvD1R)**
+* **[Kavinsky](https://open.spotify.com/artist/0UF7XLthtbSF2Eur7559oV)**
+* **[Rise of the Northstar](https://open.spotify.com/artist/5vDfbSPkurKQxpVVXALJ4K)**
 
 * * *
 
