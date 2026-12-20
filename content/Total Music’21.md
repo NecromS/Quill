@@ -4,6 +4,8 @@ tags:
   - public
 share: true
 ---
+![[./assets/total-music-banner.jpg|total-music-banner]]
+
 Полноформаты
 [Cannibal Corpse — Violence Unimagined](https://open.spotify.com/album/1OSmlc9qUXmCPzox9m9J3l)
 [Mastodon — Hushed and Grim](https://open.spotify.com/album/5xnZl7sdxxIb4rkDcbD4IC)
