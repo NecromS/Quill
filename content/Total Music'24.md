@@ -4,7 +4,8 @@ tags:
   - public
 share: true
 ---
-![[./assets/баннер - total music.PNG|баннер - total music.PNG]]
+![[./assets/total-music-banner.jpg|total-music-banner]]
+
 Практически всю зиму гонял осты к death stranding и cyberpunk 2077.
 
 # 📋 полноформаты
