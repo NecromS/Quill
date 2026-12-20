@@ -3,7 +3,7 @@ tags:
   - вишлист
 share: true
 ---
-![[./assets/Проекты/1 Идеи/идеи подарки/_resources/wishlist_-_вишлист.resources/be52f9846bbd7f14fa0daac52f902f28.jpg|be52f9846bbd7f14fa0daac52f902f28.jpg]]
+![[./assets/be52f9846bbd7f14fa0daac52f902f28.jpg|be52f9846bbd7f14fa0daac52f902f28.jpg]]
 
 # 📖 книги (бумажные)
 
@@ -64,7 +64,7 @@ _в доступе список желаемых игр, а можно прос�
 
 # 🖥️ техника
 
-* [LaMetric Time](https://lametric.com/ru-RU). "умные" настольные часы. часто можно увидеть у ютюб-блогеров. есть доступный налог [Divoom Pixoo](https://market.yandex.ru/product--tsifrovaia-pikselnaia-fotoramka-divoom-pixoo-64-pixel-art-cloud-frame-64x64-pikselei-black/1776521685?sku=101849544203&uniqueId=73204255&hid=1596792&nid=26995990&cpa=1&utm_medium=sharing)
+* [ ] [LaMetric Time](https://lametric.com/ru-RU). "умные" настольные часы. часто можно увидеть у ютюб-блогеров. есть доступный налог [Divoom Pixoo](https://market.yandex.ru/product--tsifrovaia-pikselnaia-fotoramka-divoom-pixoo-64-pixel-art-cloud-frame-64x64-pikselei-black/1776521685?sku=101849544203&uniqueId=73204255&hid=1596792&nid=26995990&cpa=1&utm_medium=sharing)
 - [ ] [GPT-Тамагочи](https://t.me/droidergram/8344). Пока что это ещё «проект», но когда нибудь я бы с удовольствием хотел себе маленький домашний ИИ.
 
 # 🛍️ магазины
@@ -75,7 +75,7 @@ _в доступе список желаемых игр, а можно прос�
 
 # 🧑‍💻 софт \[widows\]
 
-* FL Studio - DAW станция для работы с музыкой. Сейчас у меня пиратская версия, какого то года. а хочется быть мажором, чтоб прилетали обновления и все такое. [О подарочных сертификатах](https://support.image-line.com/action/knowledgebase/?id=51&ans=99).
+* [x] FL Studio - DAW станция для работы с музыкой. Сейчас у меня пиратская версия, какого то года. а хочется быть мажором, чтоб прилетали обновления и все такое. [О подарочных сертификатах](https://support.image-line.com/action/knowledgebase/?id=51&ans=99).
 - [ ] [kontakt player](https://www.native-instruments.com/en/products/komplete/samplers/kontakt-8-player/?srsltid=AfmBOorEsDdk5_rI1C7Oj9pG0FYxGgLziylQgd1kFRyIMjifTI2pbcWR). музыкансткая советовав приблуда. установка пиратки дается очень сложно. хочу заиметь лицензию на всю оставшуюся жизнь и больше никогда не думать о сложностях установки ломанной.
 
 # 🔍 всякое
