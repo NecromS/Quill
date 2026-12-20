@@ -79,6 +79,13 @@ h1.article-title {
   margin: 1.5rem auto;
 }
 
+/* Fix Quartz OFM bug: filenames ending in -<digits> get parsed as width="<digits>" with alt ending in "-" */
+.page article img[alt$="-"][width] {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+}
+
 :root[saved-theme="dark"] .page article img {
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
 }
