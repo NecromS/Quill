@@ -4,7 +4,9 @@ share: true
 # 📋 полноформаты
 
 1. **Ichika Nito - The Moon's Elbow**
-2. 
+2. **Vomitory - In Death Throes**
+3. **Down** - Volume V
+4. **Mastodon** — Marrow Deep
 
 # 🤏 синглы & EP
 
@@ -12,7 +14,7 @@ share: true
 2. 
 
 # 🗺️ открытия
-
+Seiji Igusa
 	
 
 # 👎🏻 разочарования
