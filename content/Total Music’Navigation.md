@@ -3,7 +3,7 @@ tags:
   - public
 share: true
 ---
-![[Хроники/Total Music/_resources/total-music-banner.jpg|Хроники/Total Music/_resources/total-music-banner.jpg]]
+![[./assets/total-music-banner.jpg|total-music-banner.jpg]]
 
 * [[./Total Music'26|2026]] 🐎
 * [[./Total Music'25|2025]] 🐍
