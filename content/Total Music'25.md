@@ -1,7 +1,7 @@
 ---
 share: true
 ---
-![[./IMG_0107.PNG|IMG_0107]]
+![[./assets/Хроники/Total Music/_resources/Total_Music'25.resources/IMG_0107.PNG|IMG_0107]]
 
 # 📋 полноформаты
 
