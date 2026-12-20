@@ -5,6 +5,8 @@ tags:
 source: https://vk.com/audios8139813?section=all&z=audio_playlist-29570481_80327371
 share: true
 ---
+![[./assets/total-music-banner.jpg|total-music-banner]]
+
 Новинки
 
 * **[Memoriam — The Silent Vigil](https://open.spotify.com/album/3NyfvBrVy2GgAe2zhnhIef).** Очередной год британцы попадают в этот список. Что ни год, так выстрел и кровоточащая рана. Походу после окончания Bolt Thrower осталось куча материала, ибо с момента последнего альбома болтов прошло уже 13 лет. Memoriam, не копируют стиль BT, но местами приятно напоминают величайших метателей. В целом TSV является музыкальным продолжением FTF, поэтому если зашла первая часть то зайдёт и вторая. 
