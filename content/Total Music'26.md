@@ -1,6 +1,8 @@
 ---
 share: true
 ---
+![[./assets/total-music-banner.jpg|total-music-banner]]
+
 # 📋 полноформаты
 
 1. **[Ichika Nito — The Moon's Elbow](https://open.spotify.com/album/69quTR1SlD7t3cAjoNhvYZ)**
