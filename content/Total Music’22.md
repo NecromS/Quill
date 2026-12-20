@@ -4,6 +4,8 @@ tags:
   - public
 share: true
 ---
+![[Хроники/Total Music/_resources/total-music-banner.jpg|Хроники/Total Music/_resources/total-music-banner.jpg]]
+
 ### Полноформаты
 
 1. [Meshuggah — Immutable](https://open.spotify.com/album/4AyHrqPK1V7OjtkwWMO5R6)
