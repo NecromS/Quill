@@ -5,12 +5,12 @@ tags:
 share: true
 ---
 
-![[./assets/Хроники/Total Music/_resources/Total_Music'23.resources/11.16.2023_2219PM.m4a|./_resources/Total_Music'23.resources/11.16.2023_2219PM.m4a]]
-![[./assets/Хроники/Total Music/_resources/Total_Music'23.resources/IMG_0107.PNG|IMG_0107]]
+![[./assets/11.16.2023_2219PM.m4a|./_resources/Total_Music'23.resources/11.16.2023_2219PM.m4a]]
+![[./assets/IMG_0107.PNG|IMG_0107]]
 Очередной год без музыкальных откровений. Вроде бы и не скажешь, что совсем ничего не было, но как был голодный, так и остался. Невероятно ждал релиза обожаемых дэтстеров Vomitory и получил его. Мэтры дэт-метал культов отстрелялись, но тоже без каких либо просветов.
 
 Решил немного классифицировать релизы по мини-топчикам. О стоящих вещах добавил несколько букв, но описывать что не зашло влом.
-![[./assets/Хроники/Total Music/_resources/Total_Music'23.resources/IMG_0095.WEBP|./_resources/Total_Music'23.resources/IMG_0095.WEBP]]
+![[./assets/IMG_0095.WEBP|./_resources/Total_Music'23.resources/IMG_0095.WEBP]]
 
 # 📋 полноформаты
 
