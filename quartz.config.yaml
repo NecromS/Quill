@@ -8,7 +8,7 @@ configuration:
     enableRSS: false
   theme:
     typography:
-      header: Lora
+      header: Manrope
       body: Inter
       code: JetBrains Mono
     colors:
@@ -54,7 +54,11 @@ plugins:
   - source: "@quartz-community/spacer"
     enabled: false
   - source: "@quartz-community/darkmode"
-    enabled: false
+    enabled: true
+    layout:
+      position: right
+      priority: 1
+      group: null
   - source: "@quartz-community/reader-mode"
     enabled: false
   - source: "@quartz-community/note-properties"
@@ -63,9 +67,3 @@ plugins:
     enabled: false
   - source: "@quartz-community/footer"
     enabled: false
-layout:
-  byPageType:
-    content:
-      template: full-width
-    bases:
-      template: full-width

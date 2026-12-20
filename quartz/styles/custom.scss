@@ -1,24 +1,19 @@
 @use "./variables.scss" as *;
 
-// Single centered reading column. The full-width frame already drops both
-// sidebars; these rules keep the article at a calm editorial measure.
+// Centered reading column. The default frame still renders an empty left
+// sidebar, so that column is removed and the right TOC stays on desktop.
 .page {
   max-width: 720px;
   padding: 0 1.25rem 3rem;
 }
 
-.page > #quartz-body {
-  grid-template-columns: minmax(0, 1fr);
+.page > #quartz-body .sidebar.left {
+  display: none;
 }
 
-.page[data-frame="full-width"] > #quartz-body,
-.page[data-frame="minimal"] > #quartz-body {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.page > #quartz-body .center,
-.page > #quartz-body .center.full-width,
-.page > #quartz-body .center.minimal {
+.page > #quartz-body > .center,
+.page > #quartz-body > .center.minimal {
+  grid-area: grid-center;
   max-width: 720px;
   min-width: 0;
   width: 100%;
@@ -34,9 +29,8 @@
   line-height: 1.75;
 }
 
-// Full-width still emits a trailing rule and empty footer slot after the article.
-.page[data-frame="full-width"] .center > hr,
-.page[data-frame="full-width"] .page-footer:empty {
+.page .center > hr,
+.page .page-footer:empty {
   display: none;
 }
 
@@ -119,6 +113,87 @@ blockquote,
   padding: 0.15rem 0 0.15rem 1.15rem;
   border-left: 3px solid var(--secondary);
   background: transparent;
+}
+
+button.darkmode {
+  position: fixed;
+  top: 1.15rem;
+  right: 1.25rem;
+  z-index: 50;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid var(--lightgray);
+  background: color-mix(in srgb, var(--light) 82%, transparent);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  padding: 0;
+  margin: 0;
+}
+
+button.darkmode svg {
+  position: static;
+  width: 18px;
+  height: 18px;
+  top: auto;
+}
+
+@media all and ($desktop) {
+  .page {
+    max-width: calc(720px + 280px + 3.5rem);
+  }
+
+  .page > #quartz-body {
+    grid-template-columns: minmax(0, 720px) minmax(220px, 280px);
+    grid-template-areas:
+      "grid-center grid-sidebar-right"
+      "grid-footer grid-sidebar-right";
+    justify-content: center;
+  }
+
+  .page > #quartz-body:not(:has(.sidebar.right .toc)),
+  .page[data-frame="minimal"] > #quartz-body {
+    grid-template-columns: minmax(0, 720px);
+    grid-template-areas:
+      "grid-center"
+      "grid-footer";
+  }
+
+  .page > #quartz-body .sidebar.right {
+    padding-left: 1.25rem;
+    padding-right: 0;
+  }
+
+  .page > #quartz-body .sidebar.right:not(:has(.toc)) {
+    width: 0;
+    height: 0;
+    padding: 0;
+    overflow: visible;
+  }
+}
+
+@media all and not ($desktop) {
+  .page > #quartz-body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "grid-center"
+      "grid-footer";
+  }
+
+  .page > #quartz-body .sidebar.right {
+    width: 0;
+    height: 0;
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .page > #quartz-body .sidebar.right > .toc {
+    display: none;
+  }
 }
 
 @media all and ($mobile) {
