@@ -3,7 +3,7 @@ tags:
   - вишлист
 share: true
 ---
-![[./be52f9846bbd7f14fa0daac52f902f28.jpg|be52f9846bbd7f14fa0daac52f902f28.jpg]]
+![[./assets/be52f9846bbd7f14fa0daac52f902f28.jpg|be52f9846bbd7f14fa0daac52f902f28.jpg]]
 
 # 📖 книги (бумажные)
 
