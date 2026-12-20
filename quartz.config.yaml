@@ -6,6 +6,32 @@ configuration:
   contentIndex:
     enableSiteMap: false
     enableRSS: false
+  theme:
+    typography:
+      header: Lora
+      body: Inter
+      code: JetBrains Mono
+    colors:
+      lightMode:
+        light: "#FBF8F3"
+        lightgray: "#EFE9DF"
+        gray: "#B8AEA0"
+        darkgray: "#332E2A"
+        dark: "#1F1B18"
+        secondary: "#9A4E32"
+        tertiary: "#C47A52"
+        highlight: "rgba(154, 78, 50, 0.08)"
+        textHighlight: "#F5DFB8"
+      darkMode:
+        light: "#171513"
+        lightgray: "#272320"
+        gray: "#6E655D"
+        darkgray: "#DED6CC"
+        dark: "#F5EFE6"
+        secondary: "#D98E64"
+        tertiary: "#E8AD89"
+        highlight: "rgba(217, 142, 100, 0.12)"
+        textHighlight: "#5C4428"
 plugins:
   - source: "@quartz-community/explorer"
     enabled: false
@@ -23,28 +49,23 @@ plugins:
     enabled: false
   - source: "@quartz-community/recent-notes"
     enabled: false
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  - source: "@quartz-community/page-title"
+    enabled: false
+  - source: "@quartz-community/spacer"
+    enabled: false
+  - source: "@quartz-community/darkmode"
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/content-meta"
+    enabled: false
+  - source: "@quartz-community/footer"
+    enabled: false
+layout:
+  byPageType:
+    content:
+      template: full-width
+    bases:
+      template: full-width
