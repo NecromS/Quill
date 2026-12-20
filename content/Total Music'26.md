@@ -33,4 +33,4 @@ share: true
 
 * * *
 
-# 📌 [[Total Music’Navigation|навигация]]
+# 📌 [[./Total Music’Navigation|навигация]]

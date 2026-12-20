@@ -1,7 +1,7 @@
 ---
 share: true
 ---
-![[Хроники/Total Music/_resources/Total_Music'25.resources/IMG_0107.PNG|Хроники/Total Music/_resources/Total_Music'25.resources/IMG_0107.PNG]]
+![[./IMG_0107.PNG|IMG_0107]]
 
 # 📋 полноформаты
 
@@ -28,4 +28,4 @@ share: true
 
 * * *
 
-# 📌 [[Total Music’Navigation|навигация]]
+# 📌 [[./Total Music’Navigation|навигация]]
