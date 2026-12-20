@@ -12,15 +12,15 @@ share: true
 2. [Cenobite — Dark Dimension](https://band.link/darkdimension)
 3. [Internal Damage — Великое Зло Правит](https://internaldamage.bandcamp.com/album/-)
 4. [Tuunbaq — Infected and Isolated](https://tuunbaq.bandcamp.com/track/infected-and-isolated)
-5. Nobody.one — Mercy, Please, Mercy
-6. Katalepsy — Terra Mortuus Est
+5. [Nobody.one — Mercy, Please, Mercy](https://open.spotify.com/album/7qoGb1b4LGa1jMkhE2Fj9C)
+6. [Katalepsy — Terra Mortuus Est](https://open.spotify.com/album/63UNmEW3BU5JA5k4Wk131v)
 
 Открытия:
 
-* Igorrr — авангард и метал никогда ещё не звучали так слаженно. Определено лучшее, что смогло заставить работать мои извилины при прослушивании звуков;
-* Xebalba — мрачный мексиканский метал на грани хардкора и дэта, — последнее, что открыл в своей жизни из мира экстрима;
-* Salem — в целом весь год могу посвятить вичухе, но апофеозом направления считаю именно этот экспериментальный дуэт;
-* Пошлая Молли — неожиданно врубился в молодежный поп-рочок, где практически каждая песня — дэнс хит.
+* [Igorrr](https://open.spotify.com/artist/2p2uE4i92Dn4DkThfoKIB9) — авангард и метал никогда ещё не звучали так слаженно. Определено лучшее, что смогло заставить работать мои извилины при прослушивании звуков;
+* [Xebalba](https://open.spotify.com/artist/4cysSrUcynhglKIL51ltQc) — мрачный мексиканский метал на грани хардкора и дэта, — последнее, что открыл в своей жизни из мира экстрима;
+* [Salem](https://open.spotify.com/artist/09CJcG6ndtL82D8x9VxaeT) — в целом весь год могу посвятить вичухе, но апофеозом направления считаю именно этот экспериментальный дуэт;
+* [Пошлая Молли](https://open.spotify.com/artist/0xByDfltDVpk6LDsUMHyI2) — неожиданно врубился в молодежный поп-рочок, где практически каждая песня — дэнс хит.
 
 * * *
 
