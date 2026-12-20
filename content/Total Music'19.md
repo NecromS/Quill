@@ -16,10 +16,10 @@ share: true
 
 Не оправдавшиеся ожидания:
 
-* Amon Amarth — Berserker
-* Malevolent Creation — The 13th Beast
-* Misery Index — Rituals of PowerIn Mourning
-* Gassed Up — Gnostic State
+* [Amon Amarth — Berserker](https://open.spotify.com/album/4NxlBCBuzKXCwNVNMfRGUa)
+* [Malevolent Creation — The 13th Beast](https://open.spotify.com/album/3jey81JaCDeWCG6IIaAbLQ)
+* [Misery Index — Rituals of Power](https://open.spotify.com/album/3UfGYkMLGwGq6PP1KwzPPH)In Mourning
+* [Gassed Up — Gnostic State](https://open.spotify.com/album/5IXdvV7sLUk6Xmk62FnkNQ)
 
 * * *
 
