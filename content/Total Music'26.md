@@ -37,7 +37,11 @@ share: true
 
 # 🎲 в очереди
 
-
+- **[Chat Pile — Who Loves the Sun](https://open.spotify.com/album/2ITnf8HOokOJxjv483Dszk)**
+- **[Converge — Love Is Not Enough](https://open.spotify.com/album/1ZiHuZUECf9saUhmv8vYxm)**
+- **[Immolation — Descent](https://open.spotify.com/album/1mDaT2RNgf04P88aTEjTeL)**
+- **[Archspire — Too Fast to Die](https://open.spotify.com/album/5N6SLQBIYy6dfWFp0r96yt)**
+- **[Frozen Soul — No Place of Warmth](https://open.spotify.com/album/5ncedT7f0ZDQAZhVOALo5M)**
 
 * * *
 
