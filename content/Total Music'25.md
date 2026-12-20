@@ -1,7 +1,7 @@
 ---
 share: true
 ---
-![[./assets/total-music-25.png|total-music-25]]
+![[./assets/total-music-banner.jpg|total-music-banner]]
 
 # 📋 полноформаты
 
