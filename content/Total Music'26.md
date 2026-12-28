@@ -41,7 +41,13 @@ share: true
 - **[Converge — Love Is Not Enough](https://open.spotify.com/album/1ZiHuZUECf9saUhmv8vYxm)**
 - **[Immolation — Descent](https://open.spotify.com/album/1mDaT2RNgf04P88aTEjTeL)**
 - **[Archspire — Too Fast to Die](https://open.spotify.com/album/5N6SLQBIYy6dfWFp0r96yt)**
+- **[Frozen Soul — No Place of Warmth](https://open.spotify.com/album/5ncedT7f0ZDQAZhVOALo5M)**
+- **[Infant Annihilator — The Somnial Plunge Into Cyclic Ebullition](https://open.spotify.com/album/2Uhma4B3JEAkmwgkQmyvK1)**
+- **[The Radio Dept. — Clinging to a Scheme](https://open.spotify.com/album/76UTLzQ3jWjoKXyc1WLoIH)**
+- **[Macintosh Plus — Floral Shoppe](https://open.spotify.com/album/4XmPe9frGvfLk6CUMXnfI4)**
+- **[Angine de Poitrine — Vol.II](https://open.spotify.com/album/3FqqIeynZXFBcyLS9FlWMo)**
 
 * * *
 
 # 📌 [[./Total Music’Navigation|навигация]]
+
